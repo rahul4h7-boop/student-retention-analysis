@@ -1,0 +1,263 @@
+{
+  "data": {
+    "students_total": 4424,
+    "students_stem": 1722,
+    "programs_stem": 7,
+    "left_rate_stem": 0.2932636469221835,
+    "left_rate_other": 0.3390081421169504
+  },
+  "q1": {
+    "admission only": {
+      "Logistic regression": {
+        "auc": 0.38018256221678043,
+        "auprc": 0.23311948788313877,
+        "brier": 0.22996256526155312,
+        "base_rate": 0.2932636469221835
+      },
+      "Gradient boosting": {
+        "auc": 0.5933613739352571,
+        "auprc": 0.36590619082955134,
+        "brier": 0.21959664539916426,
+        "base_rate": 0.2932636469221835
+      }
+    },
+    "first term": {
+      "Logistic regression": {
+        "auc": 0.8602853958362146,
+        "auprc": 0.747499538220212,
+        "brier": 0.11963866924299804,
+        "base_rate": 0.2932636469221835
+      },
+      "Gradient boosting": {
+        "auc": 0.8513143015205383,
+        "auprc": 0.7707770673430735,
+        "brier": 0.12925890334436305,
+        "base_rate": 0.2932636469221835
+      }
+    },
+    "first + second term": {
+      "Logistic regression": {
+        "auc": 0.894249778305686,
+        "auprc": 0.8108818005331807,
+        "brier": 0.10413499837578909,
+        "base_rate": 0.2932636469221835
+      },
+      "Gradient boosting": {
+        "auc": 0.8804241886801663,
+        "auprc": 0.8123671302074454,
+        "brier": 0.11532593709167355,
+        "base_rate": 0.2932636469221835
+      }
+    }
+  },
+  "q2_lens_explained_variance": [
+    0.345,
+    0.235
+  ],
+  "q2": {
+    "n_nodes": 25,
+    "n_edges": 149,
+    "n_components": 1,
+    "coverage": 0.959,
+    "node_left_rate_min": 0.04736842105263158,
+    "node_left_rate_max": 0.9583333333333334,
+    "cohort_left_rate": 0.2932636469221835,
+    "params": {
+      "n_bins": "(6, 4)",
+      "overlap": "0.3",
+      "min_cluster": "15",
+      "gap_percentile": "25"
+    }
+  },
+  "q2_flat_comparison": {
+    "kmeans_4": {
+      "spread": 0.7371304791029561,
+      "min": 0.1527777777777778,
+      "max": 0.8899082568807339
+    },
+    "kmeans_8": {
+      "spread": 0.8147058823529412,
+      "min": 0.08235294117647059,
+      "max": 0.8970588235294118
+    },
+    "kmeans_12": {
+      "spread": 0.8992248062015504,
+      "min": 0.0,
+      "max": 0.8992248062015504
+    },
+    "mapper_nodes": {
+      "spread": 0.9109649122807018,
+      "min": 0.04736842105263158,
+      "max": 0.9583333333333334
+    }
+  },
+  "q2_null_model": {
+    "observed_spread": 0.9109649122807018,
+    "null_spread_median": 0.18175065144228944,
+    "null_spread_p95": 0.28015649452269176,
+    "null_nodes_median": 26.5,
+    "p_value": 0.047619047619047616
+  },
+  "q2_extreme_nodes": {
+    "highest": {
+      "node": 2,
+      "n": 72,
+      "left_rate": 0.9583333333333334
+    },
+    "lowest": {
+      "node": 18,
+      "n": 190,
+      "left_rate": 0.04736842105263158
+    }
+  },
+  "q3_stability": {
+    "n_nodes_median": 25.0,
+    "n_nodes_iqr": 2.0,
+    "components_median": 1.0,
+    "spread_median": 0.9090297124819873,
+    "spread_iqr": 0.031177809934264777
+  },
+  "q3_sensitivity": [
+    {
+      "bins": "5x4",
+      "overlap": 0.2,
+      "nodes": 22,
+      "components": 1,
+      "spread": 0.9237556561085973
+    },
+    {
+      "bins": "5x4",
+      "overlap": 0.3,
+      "nodes": 21,
+      "components": 1,
+      "spread": 0.9010021257212268
+    },
+    {
+      "bins": "5x4",
+      "overlap": 0.45,
+      "nodes": 21,
+      "components": 1,
+      "spread": 0.8820834338075717
+    },
+    {
+      "bins": "6x4",
+      "overlap": 0.2,
+      "nodes": 25,
+      "components": 1,
+      "spread": 0.9096467391304348
+    },
+    {
+      "bins": "6x4",
+      "overlap": 0.3,
+      "nodes": 25,
+      "components": 1,
+      "spread": 0.9109649122807018
+    },
+    {
+      "bins": "6x4",
+      "overlap": 0.45,
+      "nodes": 26,
+      "components": 1,
+      "spread": 0.8878596767836027
+    },
+    {
+      "bins": "8x6",
+      "overlap": 0.2,
+      "nodes": 44,
+      "components": 2,
+      "spread": 0.9328358208955224
+    },
+    {
+      "bins": "8x6",
+      "overlap": 0.3,
+      "nodes": 44,
+      "components": 2,
+      "spread": 0.9094332855093257
+    },
+    {
+      "bins": "8x6",
+      "overlap": 0.45,
+      "nodes": 44,
+      "components": 1,
+      "spread": 0.9040032679738562
+    }
+  ],
+  "q4_error_by_group": {
+    "scholarship holder": {
+      "0": {
+        "n": 1308.0,
+        "left_rate": 0.356,
+        "mean_pred": 0.349,
+        "auc": 0.846,
+        "calibration_gap": -0.007
+      },
+      "1": {
+        "n": 414.0,
+        "left_rate": 0.097,
+        "mean_pred": 0.147,
+        "auc": 0.794,
+        "calibration_gap": 0.051
+      }
+    },
+    "has unpaid fees": {
+      "0": {
+        "n": 1540.0,
+        "left_rate": 0.249,
+        "mean_pred": 0.272,
+        "auc": 0.847,
+        "calibration_gap": 0.023
+      },
+      "1": {
+        "n": 182.0,
+        "left_rate": 0.665,
+        "mean_pred": 0.539,
+        "auc": 0.769,
+        "calibration_gap": -0.126
+      }
+    },
+    "displaced": {
+      "0": {
+        "n": 729.0,
+        "left_rate": 0.391,
+        "mean_pred": 0.402,
+        "auc": 0.884,
+        "calibration_gap": 0.011
+      },
+      "1": {
+        "n": 993.0,
+        "left_rate": 0.222,
+        "mean_pred": 0.226,
+        "auc": 0.799,
+        "calibration_gap": 0.004
+      }
+    },
+    "gender code": {
+      "0": {
+        "n": 1111.0,
+        "left_rate": 0.201,
+        "mean_pred": 0.235,
+        "auc": 0.843,
+        "calibration_gap": 0.035
+      },
+      "1": {
+        "n": 611.0,
+        "left_rate": 0.462,
+        "mean_pred": 0.418,
+        "auc": 0.835,
+        "calibration_gap": -0.043
+      }
+    }
+  },
+  "q4_per_program_auc": {
+    "min": 0.78125,
+    "median": 0.8235836472065287,
+    "max": 0.8793596340766152
+  },
+  "q2_node_outcome_chi2": {
+    "chi2": 638.1,
+    "dof": 24,
+    "p_value": 2.4943427152590135e-119,
+    "cramers_v": 0.621
+  },
+  "runtime_seconds": 236.6
+}

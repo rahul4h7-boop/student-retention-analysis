@@ -1,0 +1,18 @@
+course_name,students,left_pct,graduated_pct,median_admission,median_pass_rate_1st,stem
+Biofuel Production Technologies,12,66.7,8.3,118.2,0.6,True
+Equinculture,141,55.3,29.8,130.0,0.8,True
+Informatics Engineering,170,54.1,8.2,123.4,0.4,True
+Management (evening),268,50.7,29.1,130.0,0.8,False
+Basic Education,192,44.3,29.7,122.4,0.8,False
+Agronomy,210,41.0,41.4,130.0,0.8,True
+Oral Hygiene,86,38.4,41.9,120.6,0.9,True
+Animation and Multimedia Design,215,38.1,44.7,134.8,0.0,False
+Tourism,252,38.1,45.6,121.6,0.8,False
+Advertising and Marketing Management,268,35.4,46.6,120.0,0.8,False
+Management,380,35.3,36.3,121.0,0.8,False
+Social Service (evening),215,33.0,57.2,120.0,0.8,False
+Journalism and Communication,331,30.5,59.2,126.9,1.0,False
+Veterinary Nursing,337,26.7,51.0,130.0,0.8,True
+Communication Design,226,22.6,58.8,127.1,1.0,False
+Social Service,355,18.3,69.9,125.2,1.0,False
+Nursing,766,15.4,71.5,127.3,0.9,True
